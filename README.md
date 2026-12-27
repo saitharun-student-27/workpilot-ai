@@ -17,6 +17,4 @@ An AI productivity companion that organises project conversations, memory and ta
 - frontend/ — Frontend application
 - backend/ — Backend API
 
-## Setup
-
-Coming soon.
+## Setup — coming soon
